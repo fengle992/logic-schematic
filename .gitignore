@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env*
+*.map
+mcp-config.json
+data.json
+.obsidian/

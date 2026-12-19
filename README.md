@@ -4,9 +4,11 @@
 
 [官网与交互演示](https://logicschematic.com/) · [下载最新版本](https://github.com/fengle992/logic-schematic/releases/latest) · [反馈问题](https://github.com/fengle992/logic-schematic/issues)
 
+Map causal relationships, use note properties and task completion as inputs, and simulate confidence across connected diagrams. Desktop only. No account or payment required.
+
 ## 安装与升级
 
-1. 在 Releases 的 Assets 中下载 Logic-Schematic-版本号.zip。GitHub 自动生成的 Source code 压缩包只包含本仓库的说明文件。
+1. 在 Releases 的 Assets 中下载 Logic Schematic.zip。请勿选择 GitHub 自动生成的 Source code 压缩包。
 2. 解压后将整个 ob-logic 文件夹放进目标笔记库的 .obsidian/plugins/ 目录。确认文件路径为 .obsidian/plugins/ob-logic/manifest.json。
 3. 重新加载 Obsidian，在设置的第三方插件列表中启用 Logic Schematic。
 4. 打开命令面板，执行「Logic Schematic: 新建逻辑图」。在领域面板双击节点类型，创建第一张图。
@@ -28,12 +30,22 @@
 
 Logic Schematic is a visual reasoning plugin for Obsidian. Connect notes, map dependencies, and explore how changes affect a conclusion.
 
-Download the versioned ZIP under [Release assets](https://github.com/fengle992/logic-schematic/releases/latest). Extract the ob-logic folder into your vault’s .obsidian/plugins/ directory, reload Obsidian and enable Logic Schematic in Community plugins. Keep data.json when upgrading. The optional desktop MCP integration is off by default.
+Download Logic Schematic.zip under [Release assets](https://github.com/fengle992/logic-schematic/releases/latest). Extract the ob-logic folder into your vault’s .obsidian/plugins/ directory, reload Obsidian and enable Logic Schematic in Community plugins. Keep data.json when upgrading. The optional desktop MCP integration is off by default.
 
 Optional WebSocket output sends signal values and timestamps to an endpoint you configure. Desktop export writes PDF, PNG or JPG to a location you choose.
 
 ## 发布说明
 
-本仓库提供安装包、文档和问题反馈。插件源代码未公开。第三方组件的许可说明见安装包中的 THIRD-PARTY-NOTICES.txt。
+本仓库提供完整源码、安装包、文档和问题反馈。第三方组件的许可说明见安装包中的 THIRD-PARTY-NOTICES.txt。
 
 免费安装和使用，未经许可禁止再分发。Free to install and use. Redistribution requires permission. [License](LICENSE)
+
+## Build and review
+
+Use Node.js 22 or later and run `npm ci`, `npm test`, then `npm run build`. The desktop plugin and optional local MCP server share one entry point. Copy main.js, manifest.json and styles.css from dist/ob-logic into the plugin folder. After upgrading from 0.12, copy the new MCP configuration from settings.
+
+## Data access
+
+The plugin reads vault notes and indexes locally. Dataview is optional for advanced queries. WebSocket output is off by default. Enabling it sends channel, confidence, state, threshold and timestamp to your configured device. Export writes only to the selected destination. Optional local MCP uses a named pipe or Unix socket and a per-session credential under ~/.ob-logic-mcp outside the vault. Trusted clients can read graph data and optionally edit graphs. Clients may send that data to their AI provider. See [MCP](MCP.md) and [Signals](SIGNALS.md).
+
+MCP 默认关闭。开启后会在用户主目录的 .ob-logic-mcp 文件夹保存本机会话凭据。升级后请从设置重新复制 MCP 配置。

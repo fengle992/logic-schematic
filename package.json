@@ -1,0 +1,24 @@
+{
+  "name": "logic-schematic",
+  "version": "0.13.0",
+  "description": "",
+  "main": "src.js",
+  "scripts": {
+    "test": "node layout.test.js && node logic.test.js",
+    "build": "node build.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "dependencies": {
+    "@dagrejs/dagre": "^3.1.5",
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "esbuild": "^0.28.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  },
+  "private": true
+}
