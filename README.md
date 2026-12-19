@@ -9,11 +9,17 @@ Map causal relationships, use note properties and task completion as inputs, and
 ## 安装与升级
 
 1. 在 Releases 的 Assets 中下载 Logic Schematic.zip。请勿选择 GitHub 自动生成的 Source code 压缩包。
-2. 解压后将整个 ob-logic 文件夹放进目标笔记库的 .obsidian/plugins/ 目录。确认文件路径为 .obsidian/plugins/ob-logic/manifest.json。
+2. 解压后将整个 logic-schematic 文件夹放进目标笔记库的 .obsidian/plugins/ 目录。确认文件路径为 .obsidian/plugins/logic-schematic/manifest.json。
 3. 重新加载 Obsidian，在设置的第三方插件列表中启用 Logic Schematic。
 4. 打开命令面板，执行「Logic Schematic: 新建逻辑图」。在领域面板双击节点类型，创建第一张图。
 
 升级前请备份笔记库，停用插件后覆盖同名运行文件，保留原有 data.json 和逻辑图。需要 Obsidian 1.5.0 或以上版本。
+
+## 从 ob-logic 迁移
+
+请先备份笔记库并停用旧版。完全退出 Obsidian 后，将旧插件目录 ob-logic 中的 data.json 复制到新目录 logic-schematic，再启用新版。不要同时启用两个版本。逻辑图和笔记无需转换。请重新复制 MCP 配置并检查快捷键。
+
+Disable the old ob-logic plugin before enabling logic-schematic. Back up the vault, quit Obsidian and copy data.json from the old plugin directory to the new one. Keep your graph files. Refresh MCP settings and check your hotkeys.
 
 ## 功能
 
@@ -30,7 +36,7 @@ Map causal relationships, use note properties and task completion as inputs, and
 
 Logic Schematic is a visual reasoning plugin for Obsidian. Connect notes, map dependencies, and explore how changes affect a conclusion.
 
-Download Logic Schematic.zip under [Release assets](https://github.com/fengle992/logic-schematic/releases/latest). Extract the ob-logic folder into your vault’s .obsidian/plugins/ directory, reload Obsidian and enable Logic Schematic in Community plugins. Keep data.json when upgrading. The optional desktop MCP integration is off by default.
+Download Logic Schematic.zip under [Release assets](https://github.com/fengle992/logic-schematic/releases/latest). Extract the logic-schematic folder into your vault’s .obsidian/plugins/ directory, reload Obsidian and enable Logic Schematic in Community plugins. Keep data.json when upgrading. The optional desktop MCP integration is off by default.
 
 Optional WebSocket output sends signal values and timestamps to an endpoint you configure. Desktop export writes PDF, PNG or JPG to a location you choose.
 
@@ -42,7 +48,7 @@ Optional WebSocket output sends signal values and timestamps to an endpoint you 
 
 ## Build and review
 
-Use Node.js 22 or later and run `npm ci`, `npm test`, then `npm run build`. The desktop plugin and optional local MCP server share one entry point. Copy main.js, manifest.json and styles.css from dist/ob-logic into the plugin folder. After upgrading from 0.12, copy the new MCP configuration from settings.
+Use Node.js 22 or later and run `npm ci`, `npm test`, then `npm run build`. The desktop plugin and optional local MCP server share one entry point. Copy main.js, manifest.json and styles.css from dist/logic-schematic into the plugin folder. After upgrading from 0.12, copy the new MCP configuration from settings.
 
 ## Data access
 

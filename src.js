@@ -431,7 +431,7 @@ class Logic extends TextFileView {
         tr("设置"),
         () => {
           this.app.setting.open();
-          this.app.setting.openTabById(type);
+          this.app.setting.openTabById(this.manifest.id);
         },
         "settings",
       );
