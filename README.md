@@ -20,12 +20,20 @@
 - 使用 AND、OR 等运算符推演条件变化。支持中英文界面。
 - 可选的桌面端 MCP 接口支持查询、模拟和编辑。默认关闭，详见 [MCP 使用说明](MCP.md)。
 
+- 在笔记中嵌入逻辑图，例如 ![[逻辑图.shclogic]]。桌面端可导出 PDF、PNG 和 JPG。
+- [信号端口](SIGNALS.md)支持 Dataview 输入、图输入、触发器、定时器和输出端。使用 Dataview 查询需要另行安装并启用 Dataview。
+- WebSocket 发送默认关闭。启用后，插件向你指定的设备发送通道、置信度、状态、阈值和时间。导出文件会写入你选择的位置。
+
 ## English
 
 Logic Schematic is a visual reasoning plugin for Obsidian. Connect notes, map dependencies, and explore how changes affect a conclusion.
 
 Download the versioned ZIP under [Release assets](https://github.com/fengle992/logic-schematic/releases/latest). Extract the ob-logic folder into your vault’s .obsidian/plugins/ directory, reload Obsidian and enable Logic Schematic in Community plugins. Keep data.json when upgrading. The optional desktop MCP integration is off by default.
 
+Optional WebSocket output sends signal values and timestamps to an endpoint you configure. Desktop export writes PDF, PNG or JPG to a location you choose.
+
 ## 发布说明
 
 本仓库提供安装包、文档和问题反馈。插件源代码未公开。第三方组件的许可说明见安装包中的 THIRD-PARTY-NOTICES.txt。
+
+免费安装和使用，未经许可禁止再分发。Free to install and use. Redistribution requires permission. [License](LICENSE)
