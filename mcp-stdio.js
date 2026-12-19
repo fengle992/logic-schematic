@@ -9,11 +9,11 @@ const { endpoint, address } = require("./mcp-address");
 function request(name, args) {
   return new Promise((resolve, reject) => {
     const { token } = JSON.parse(fs.readFileSync(endpoint(__dirname), "utf8"));
-    if (!/^[a-f0-9]{64}$/.test(token)) throw Error("Invalid Logic Schematic session");
+    if (!/^[a-f0-9]{64}$/.test(token)) throw Error("Invalid Logic Schematic Legacy session");
     const client = net.createConnection(address(token));
     let data = "";
     client.setEncoding("utf8");
-    client.setTimeout(30000, () => client.destroy(Error("Logic Schematic timeout")));
+    client.setTimeout(30000, () => client.destroy(Error("Logic Schematic Legacy timeout")));
     client.on("error", reject);
     client.on("connect", () =>
       client.write(JSON.stringify({ token, name, args }) + "\n"),
@@ -33,7 +33,7 @@ function request(name, args) {
     });
   });
 }
-const server = new McpServer({ name: "ob-logic", title: "Logic Schematic", version: "0.13.1" });
+const server = new McpServer({ name: "ob-logic", title: "Logic Schematic Legacy", version: "0.13.2" });
 for (const [name, [description, inputSchema, write]] of Object.entries(tools)) {
   server.registerTool(
     name,
@@ -60,7 +60,7 @@ for (const [name, [description, inputSchema, write]] of Object.entries(tools)) {
             {
               type: "text",
               text: ["ENOENT", "ECONNREFUSED", "EPIPE"].includes(err.code)
-                ? "Open the correct Obsidian vault and enable Logic Schematic MCP in settings."
+                ? "Open the correct Obsidian vault and enable Logic Schematic Legacy MCP in settings."
                 : err.message,
             },
           ],

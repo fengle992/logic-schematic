@@ -1,17 +1,21 @@
-# Logic Schematic
+# Logic Schematic Legacy
+
+旧版 `ob-logic` 已归档。请使用 [Logic Schematic 新版及迁移说明](https://github.com/fengle992/obsidian-logic-schematic)。请勿同时启用两个版本。
+
+This is the archived ob-logic edition. See the [current project](https://github.com/fengle992/obsidian-logic-schematic) for installation and migration.
 
 在 Obsidian 中连接笔记、绘制因果图，改变前提并观察结论的置信度。
 
-[官网与交互演示](https://logicschematic.com/) · [下载最新版本](https://github.com/fengle992/logic-schematic/releases/latest) · [反馈问题](https://github.com/fengle992/logic-schematic/issues)
+[官网与交互演示](https://logicschematic.com/) · [下载旧版](https://github.com/fengle992/logic-schematic/releases/latest) · [反馈问题](https://github.com/fengle992/logic-schematic/issues)
 
 Map causal relationships, use note properties and task completion as inputs, and simulate confidence across connected diagrams. Desktop only. No account or payment required.
 
 ## 安装与升级
 
-1. 在 Releases 的 Assets 中下载 Logic Schematic.zip。请勿选择 GitHub 自动生成的 Source code 压缩包。
+1. 在 Releases 的 Assets 中下载 Logic Schematic Legacy.zip。请勿选择 GitHub 自动生成的 Source code 压缩包。
 2. 解压后将整个 ob-logic 文件夹放进目标笔记库的 .obsidian/plugins/ 目录。确认文件路径为 .obsidian/plugins/ob-logic/manifest.json。
-3. 重新加载 Obsidian，在设置的第三方插件列表中启用 Logic Schematic。
-4. 打开命令面板，执行「Logic Schematic: 新建逻辑图」。在领域面板双击节点类型，创建第一张图。
+3. 重新加载 Obsidian，在设置的第三方插件列表中启用 Logic Schematic Legacy。
+4. 打开命令面板，执行「Logic Schematic Legacy: 新建逻辑图」。在领域面板双击节点类型，创建第一张图。
 
 升级前请备份笔记库，停用插件后覆盖同名运行文件，保留原有 data.json 和逻辑图。需要 Obsidian 1.5.0 或以上版本。
 
@@ -28,9 +32,9 @@ Map causal relationships, use note properties and task completion as inputs, and
 
 ## English
 
-Logic Schematic is a visual reasoning plugin for Obsidian. Connect notes, map dependencies, and explore how changes affect a conclusion.
+Logic Schematic Legacy is a visual reasoning plugin for Obsidian. Connect notes, map dependencies, and explore how changes affect a conclusion.
 
-Download Logic Schematic.zip under [Release assets](https://github.com/fengle992/logic-schematic/releases/latest). Extract the ob-logic folder into your vault’s .obsidian/plugins/ directory, reload Obsidian and enable Logic Schematic in Community plugins. Keep data.json when upgrading. The optional desktop MCP integration is off by default.
+Download Logic Schematic Legacy.zip under [Release assets](https://github.com/fengle992/logic-schematic/releases/latest). Extract the ob-logic folder into your vault’s .obsidian/plugins/ directory, reload Obsidian and enable Logic Schematic Legacy in Community plugins. Keep data.json when upgrading. The optional desktop MCP integration is off by default.
 
 Optional WebSocket output sends signal values and timestamps to an endpoint you configure. Desktop export writes PDF, PNG or JPG to a location you choose.
 
