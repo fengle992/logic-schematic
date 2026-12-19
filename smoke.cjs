@@ -1,7 +1,7 @@
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
-const dir = path.resolve(__dirname, "dist/logic-schematic");
+const dir = path.resolve(__dirname, "dist/ob-logic");
 for (const file of ["main.js"]) {
   const js = fs.readFileSync(path.join(dir, file), "utf8");
   assert.doesNotMatch(

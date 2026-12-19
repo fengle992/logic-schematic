@@ -1,6 +1,6 @@
 const fs = require("node:fs"),
   path = require("node:path");
-const dir = "dist/logic-schematic/";
+const dir = "dist/ob-logic/";
 const result = require("esbuild").buildSync({
   entryPoints: ["community.js"],
   bundle: true,

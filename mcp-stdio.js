@@ -33,7 +33,7 @@ function request(name, args) {
     });
   });
 }
-const server = new McpServer({ name: "ob-logic", title: "Logic Schematic", version: "0.14.0" });
+const server = new McpServer({ name: "ob-logic", title: "Logic Schematic", version: "0.13.1" });
 for (const [name, [description, inputSchema, write]] of Object.entries(tools)) {
   server.registerTool(
     name,
