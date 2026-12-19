@@ -1,6 +1,6 @@
 {
   "name": "logic-schematic",
-  "version": "0.13.0",
+  "version": "0.13.1",
   "description": "",
   "main": "src.js",
   "scripts": {
@@ -8,7 +8,7 @@
     "build": "node build.cjs"
   },
   "keywords": [],
-  "author": "",
+  "author": "fengle992",
   "license": "UNLICENSED",
   "type": "commonjs",
   "dependencies": {
